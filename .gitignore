@@ -1,0 +1,6 @@
+# Caché de los ZIP de PLACSP (~200 MB): se regenera con buscar.py
+datos/
+# Resultados de cada ejecución de buscar.py
+salida/
+__pycache__/
+*.pyc
